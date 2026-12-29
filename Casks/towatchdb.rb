@@ -7,8 +7,8 @@
 # opens without Gatekeeper's prompt.
 # For each release, set version and the zip's sha256 (shasum -a 256).
 cask "towatchdb" do
-  version "2.1.2"
-  sha256 "ee650ab13d50f93eb0813303cab79be4a52255b85db49b08cf7a9abcadaf1873"
+  version "2.2.0"
+  sha256 "09adc8c915908cb4c75619478d55708c260bc59cb2d0906d6b3991bddfa10cc8"
 
   url "https://github.com/msk-mdi/ToWatchDB/releases/download/MacOS-#{version}/ToWatchDB.app.zip"
   name "ToWatchDB"
